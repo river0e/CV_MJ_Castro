@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>M.J Castro Rivero</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/details.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="js/scripts.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-panel">
+        <div class="avatar-wrapper">
+          <img src="Imagen/unnamed.jpg" alt="Foto" class="avatar" />
+          <span class="tooltip">¿Quieres saber más? Pulsa</span>
+        </div>
+
+        <h1>MARÍA J. CASTRO RIVERO</h1>
+
+        <p>
+          Estudiante de Desarrollo de Aplicaciones Multiplataforma, con amplia
+          experiencia en atención al cliente y gestión de equipos.<br />
+          Tras más de una década dedicada a la rama sanitaria, he decidido dar
+          el salto al sector tecnológico.<br />
+          Actualmente, busco crecer y aportar valor en proyectos innovadores.
+        </p>
+
+        <div class="social-buttons">
+          <a href="https://github.com/river0e" target="_blank" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=mj.castro.rivero@gmail.com"
+            target="_blank"
+            title="Enviar correo"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/maria-j-castro-rivero-3ab027316"
+            target="_blank"
+            title="Ir a mi LinkedIn"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <div class="card" data-aos="fade-up">
+          <h2><span class="icon">🔋</span> Experiencia</h2>
+          <div class="content">
+            <p>
+              <strong>Prácticas en equipo de Infraestructura</strong><br /><em
+                >VOXEL MEDIA, S.L.U 2025 (actualidad)</em
+              ><br />
+              Automatización con Terraform, metodologías ágiles y soporte en
+              migración a Azure.
+            </p>
+            <p>
+              <strong>Higienista Bucodental</strong><br /><em
+                >Clínica Dental AA y Collazo Bermejo 2015–2024</em
+              ><br />
+              Atención al paciente, coordinación de equipos y gestión
+              administrativa.
+            </p>
+            <p>
+              <strong>Gerente y Directora</strong><br /><em
+                >La Batcueva Cómic 2008–2012</em
+              ><br />
+              Gestión administrativa, organización de eventos y viajes a Japón.
+            </p>
+          </div>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="400">
+          <h2><span class="icon">💡</span> Formación</h2>
+          <div class="content">
+            <p>
+              <strong>Desarrollo de Aplicaciones Multiplataforma</strong><br />
+              <em>IES Augustobriga (2024 - Actualidad)</em>
+            </p>
+            <p>
+              <strong>Desarrollo web con HTML y CSS</strong><br />
+              <em>Feval Gestión de servicios S.L.U 2025</em>
+            </p>
+            <p>
+              <strong>Técnico Superior Higiene Bucodental</strong><br />
+              <em>Cesur Madrid (2017 - 2018)</em>
+            </p>
+            <p>
+              <strong>Técnico Cuidados Auxiliares de Enfermería</strong><br />
+              <em>IES Pérez Comendador (2013 - 2014)</em>
+            </p>
+          </div>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="400">
+          <h2><span class="icon">⚙️</span> Habilidades</h2>
+          <div class="content">
+            <p>
+              <strong>Programación y desarrollo web:</strong> Java, Python, JavaScript,
+              HTML5, CSS3, Responsive Design.
+            </p>
+            <p>
+              <strong>Bases de datos y herramientas:</strong> SQL, diseño básico
+              de bases de datos, NetBeans, VS Code, Git.
+            </p>
+            <p>
+              <strong>Cloud y DevOps:</strong> Infraestructura como Código
+              (Terraform), Microsoft Azure (servicios Cloud básicos).
+            </p>
+            <p>
+              <strong>Competencias transversales:</strong> Comunicación
+              efectiva, trabajo en equipo, atención al cliente, adaptación
+              tecnológica.
+            </p>
+          </div>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="400">
+          <h2><span class="icon">📧</span> Contacto</h2>
+          <div class="content">
+            <p><strong>Teléfono:</strong> 667765171</p>
+            <p><strong>Mail:</strong> mj.castro.rivero@gmail.com</p>
+            <p><strong>Dirección:</strong> Plasencia (Cáceres)</p>
+          </div>
+        </div>
+        <div class="card back-btn">
+  <h2><span class="icon">⬅️</span> Volver</h2>
+</div>
+      </div>
+    </div>
+
+    <script>
+      window.addEventListener("load", () => {
+        AOS.init();
+
+        // Expansión de tarjetas en móviles
+        const cards = document.querySelectorAll(".card");
+
+        cards.forEach((card) => {
+          card.addEventListener("click", (e) => {
+            e.stopPropagation(); // evita que se cierre al hacer clic dentro
+            // cerrar otras activas
+            cards.forEach((c) => {
+              if (c !== card) c.classList.remove("active");
+            });
+            // alternar la actual
+            card.classList.toggle("active");
+          });
+        });
+
+        // Clic fuera de las tarjetas, se cierran todas
+        document.addEventListener("click", () => {
+          cards.forEach((card) => card.classList.remove("active"));
+        });
+      });
+    </script>
+  </body>
+</html>
